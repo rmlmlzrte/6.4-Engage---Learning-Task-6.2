@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SVG Animated Icon</title>
+</head>
+<body>
+
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Rotating rays -->
+  <g stroke="#f7a800" stroke-width="10" stroke-linecap="round">
+    <line x1="150" y1="20" x2="150" y2="55"/>
+    <line x1="150" y1="245" x2="150" y2="280"/>
+    <line x1="20" y1="150" x2="55" y2="150"/>
+    <line x1="245" y1="150" x2="280" y2="150"/>
+    <line x1="58" y1="58" x2="83" y2="83"/>
+    <line x1="217" y1="217" x2="242" y2="242"/>
+    <line x1="58" y1="242" x2="83" y2="217"/>
+    <line x1="217" y1="83" x2="242" y2="58"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 150 150" to="360 150 150" dur="8s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Pulsing sun -->
+  <circle cx="150" cy="150" r="70" fill="#ffd23f" stroke="#f7a800" stroke-width="6">
+    <animate attributeName="r" values="70;80;70" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Eyes -->
+  <circle cx="125" cy="140" r="7" fill="#6b4f46"/>
+  <circle cx="175" cy="140" r="7" fill="#6b4f46"/>
+
+  <!-- Smile -->
+  <path d="M120,170 Q150,200 180,170" fill="none" stroke="#6b4f46" stroke-width="6" stroke-linecap="round"/>
+
+</svg>
+
+</body>
+</html>
